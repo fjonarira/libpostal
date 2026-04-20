@@ -283,8 +283,8 @@ roundabout
 route|rt|rte
 row|rw
 run|rn
-saint|st
-sainte|ste
+saint|st|st.
+sainte|ste|ste.
 san|s
 santa|sta
 shoal|shl

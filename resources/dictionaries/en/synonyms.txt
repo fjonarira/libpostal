@@ -5,6 +5,7 @@ creek|cr|crk
 county|co|cty
 downs|downes|dwns
 flats|flts
+fjona|fjon|fr
 forest|frst|fst
 fort|ft
 fords|frds
@@ -24,6 +25,7 @@ lakes|lks
 little|ltl|lttl|littl|litl
 lock|lck
 locks|lcks
+luke's|lukes
 lower|low|lwr|lr
 medical|med
 memorial|mem
@@ -37,12 +39,14 @@ national|natl|nat'l
 neck|nck
 orchard|orch
 paradise|pde|pdse
+pasho toska|pasho|pt|toska
 port|pt|prt
 park|pk|prk
 rear of|r / o|r o
 river|riv|rvr|rivr
 slope|slpe|slp
 springs|spgs|sprngs
+st lukes place|saint lukes place|saint luke's place|st luke's place|st. luke's place|st. lukes place
 stream|strm|stm
 triangle|tri
 upper|up|upr|uppr

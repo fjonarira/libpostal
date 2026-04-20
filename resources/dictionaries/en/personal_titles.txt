@@ -60,9 +60,9 @@ professors|profs
 queen
 reverend|rev
 right honorable|right honorable|right honourable|right hon|rt honorable|rt honorable|rt honourable|rt hon|rh|r h|r hon|right and honorable|right and honourable
-saint|st
+saint|st|st.
 saints|ss
-sainte|ste
+sainte|ste|ste.
 san|s
 santa|sta
 sargeant|sgt

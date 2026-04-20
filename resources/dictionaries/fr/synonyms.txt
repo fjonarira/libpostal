@@ -4,11 +4,14 @@ charmille|chi
 colline|coli
 collines|colis
 enceinte|en
+fjona|fjon|fr
 fleuve|fl
 grand|gd|gr|g
 mont|mt|mnt
+pasho toska|pasho|pt|toska
 petite|p|pt
 porche|pch
 rivière|riviere|riv
+st lukes place|saint lukes place|saint luke's place|st luke's place|st. luke's place|st. lukes place
 village|vge
 villages|vges

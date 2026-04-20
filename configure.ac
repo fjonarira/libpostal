@@ -84,15 +84,23 @@ AS_IF([test "x$FOUND_SHUF" = xyes],  [AC_DEFINE([HAVE_SHUF], [1], [shuf availabl
 AS_IF([test "x$FOUND_GSHUF" = xyes],  [AC_DEFINE([HAVE_GSHUF], [1], [gshuf available])])
 
 # ------------------------------------------------------------------
-# Checks for SSE2 build
+# Checks for SSE2 build (x86/x86_64 only; clang rejects -msse2 on arm64)
 # ------------------------------------------------------------------
+
+AC_CANONICAL_HOST
+sse2_default=yes
+case "$host_cpu" in
+  aarch64|arm64) sse2_default=no ;;
+esac
 
 AC_ARG_ENABLE([sse2],
     AS_HELP_STRING(
         [--disable-sse2],
         [disable SSE2 optimization routines]
         )
-    )
+    ,
+    [],
+    [enable_sse2=$sse2_default])
 
 AS_IF([test "x$enable_sse2" != "xno"], [
     CFLAGS="-mfpmath=sse -msse2 -DUSE_SSE ${CFLAGS}"
